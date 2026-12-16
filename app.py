@@ -5,7 +5,7 @@ import streamlit as st
 # CONFIGURACIÓN GENERAL
 # =========================
 st.set_page_config(
-    page_title="Wordle Contenidos Primero Medio",
+    page_title="Wordle Contenidos Ciencias de La Tierra",
     page_icon="🟩",
     layout="centered"
 )
@@ -168,7 +168,7 @@ st.markdown(
 # =========================
 st.markdown('<div class="titulo">🌍 Wordle: Contenidos 1° Medio</div>', unsafe_allow_html=True)
 st.markdown(
-    '<div class="subtitulo">Adivina una palabra de 5 letras relacionada con Física </div>',
+    '<div class="subtitulo">Adivina una palabra de 5 letras relacionada con Ciencias de la Tierra</div>',
     unsafe_allow_html=True
 )
 
